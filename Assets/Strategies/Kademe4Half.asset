@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b1a2c9e9da23a6340b685ab75b9f19bd, type: 3}
+  m_Name: Kademe4Half
+  m_EditorClassIdentifier: 
+  unlockPrice: 45000
+  maxLevel: 5
+  initialMoneyPopCooldown: 5
+  _moneyFieldUpgradePrice: 1500
+  fieldUpgradeIncreaseAmount: 1500
+  cooldownReductionRatePerLevel: 0.5
+  minMoneyPopCooldown: 0.5
+  initialStickmanCapacity: 1
+  maxStickmanCapacity: 10
+  _homeBaseUpgradePrice: 1200

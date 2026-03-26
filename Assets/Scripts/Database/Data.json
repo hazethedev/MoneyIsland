@@ -1,0 +1,15 @@
+{
+    "currentMoney": 0,
+    "islands": [
+        {
+            "id": 1,
+            "type": "homebase",
+            "capacity": 1
+        },
+        {
+            "id": 2,
+            "type": "field",
+            "moneySpawnPerSecond": 1
+        }
+    ]
+}
